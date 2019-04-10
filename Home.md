@@ -1,4 +1,5 @@
 # Welcome to the fuzzy-spoon wiki!
+![Logo](https://gillcleerenpluralsight.blob.core.windows.net/files/pluralsight.png)
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ut suscipit nulla. Aliquam commodo, sapien sit amet sagittis luctus, augue lorem lacinia est, quis eleifend metus libero ut quam. Phasellus congue ipsum a tristique volutpat. Sed pharetra enim sed dui fringilla ornare. Duis risus tortor, mollis sed eros ut, sollicitudin placerat felis. Aliquam iaculis ligula quis arcu varius, sed ornare neque laoreet. Suspendisse a malesuada nunc. Vivamus sit amet ipsum augue. Nunc vitae ultricies ipsum. Praesent placerat vehicula porttitor. Nulla fringilla posuere magna ut pretium.
 
